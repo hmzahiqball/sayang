@@ -1,0 +1,70 @@
+/* Editorial Typography Utilities */
+
+.font-masthead {
+  font-family: var(--font-masthead);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.font-letter {
+  font-family: var(--font-letter);
+  line-height: 1.65;
+}
+
+.font-editorial-sans {
+  font-family: var(--font-sans);
+}
+
+.font-editorial-mono {
+  font-family: var(--font-mono);
+}
+
+/* Newspaper metadata & micro-labels */
+.editorial-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.editorial-kicker-dark {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted-on-dark);
+}
+
+/* Classic newspaper double rule */
+.rule-double {
+  border-top: 3px solid var(--color-rule);
+  border-bottom: 1px solid var(--color-rule);
+  height: 7px;
+  width: 100%;
+}
+
+.rule-double-dark {
+  border-top: 3px solid var(--color-ivory-on-dark);
+  border-bottom: 1px solid rgba(243, 239, 230, 0.45);
+  height: 7px;
+  width: 100%;
+}
+
+.rule-dotted {
+  border-top: 1px dotted var(--color-rule-subtle);
+  width: 100%;
+}
+
+/* Subtle ink selection */
+::selection {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}

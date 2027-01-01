@@ -1,0 +1,55 @@
+:root {
+  /* Core Monochromatic Editorial Palette */
+  --color-paper: #f5f2eb;
+  --color-paper-alt: #ede8dd;
+  --color-paper-elevated: #faf8f3;
+
+  --color-ink: #111110;
+  --color-ink-soft: #2b2a27;
+  --color-ink-muted: #6e6a61;
+  --color-ink-faint: #9b968c;
+
+  --color-rule: #1a1917;
+  --color-rule-subtle: rgba(17, 17, 16, 0.16);
+  --color-rule-hairline: rgba(17, 17, 16, 0.09);
+
+  /* Darkroom Surfaces (Invitation, ASCII Canvas, 3D Stage, Lightbox) */
+  --color-obsidian: #0c0c0b;
+  --color-obsidian-soft: #161614;
+  --color-ivory-on-dark: #f3efe6;
+  --color-muted-on-dark: #9c978d;
+  --color-rule-on-dark: rgba(243, 239, 230, 0.18);
+
+  /* Subtle Warm Metallic Accent */
+  --color-silver: #a6a29a;
+
+  /* Typography Families */
+  --font-masthead: 'UnifrakturMaguntia', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-letter: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 78rem;
+  --gutter-x: clamp(1.25rem, 4vw, 3.5rem);
+  --section-py: clamp(4rem, 9vh, 7.5rem);
+
+  /* Radii (Vintage print feel — sharp to minimal) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 380ms;
+  --duration-slow: 720ms;
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 30;
+  --z-overlay: 40;
+  --z-grain: 50;
+  --z-modal: 60;
+}
